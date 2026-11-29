@@ -2,9 +2,9 @@
 
 **Oregon Quant Group: 5-Week Asset Comparison Project**
 
-**Name:** [FILL IN]
-**My pair:** [FILL IN] vs. [FILL IN]
-**Core question:** [FILL IN: copy it from the project guide]
+**Name:** Ike Andrews
+**My pair:** SPY vs. RSP
+**Core question:** Why do these two assets have difffernt returns when they track the same companies?
 
 This is a starter template: a folder structure plus one notebook per week, with the deliverables laid out.
 **You write the code and the analysis.** Replace anything marked `[FILL IN]`.
