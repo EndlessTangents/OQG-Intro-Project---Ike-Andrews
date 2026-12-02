@@ -69,9 +69,9 @@ Sharpe matches raw return rankings because they have nearly identical volitility
 
 | | SPY rule | SPY buy & hold | RSP rule | RSP buy & hold |
 | --- | --- | --- | --- | --- |
-| Sharpe | 1.02 | 0.87 | 0.61 | 0.68 |
-| Max drawdown | -0.20 | -0.34 | -0.24 | -0.39 |
-| Total return | 1.89 | 2.72 | 0.82 | 1.75 |
+| Sharpe | 0.86 | 0.75 | 0.45 | 0.56 |
+| Max drawdown | -0.18 | -0.34 | -0.22 | -0.39 |
+| Total return | 2.00 | 2.72 | 0.89 | 1.75 |
 | Trades | 49.00 | 1.00 | 67.00 | 1.00 |
 
 Both beat buy-and-hold on max drawdown because that is exactly what this strategy attempts to avoid. Otherwise, the rule loses to buy and hold on returns for SPY and that plus sharpe ratio for RSP.
@@ -82,16 +82,16 @@ Furthermore, based on this varied windows graph, SPY's sharpe ratio success migh
 
 | | 0 bp | 5 bp | 10 bp | 20 bp | 50 bp | Buy and hold |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sharpe | 1.02 | 1.00 | 0.98 | 0.93 | 0.80 | 0.87 |
-| Max drawdown | -0.20 | -0.21 | -0.22 | -0.23 | -0.28 | -0.34 |
-| Total return | 1.89 | 1.82 | 1.76 | 1.62 | 1.26 | 2.72 |
+| Sharpe | 0.86 | 0.84 | 0.82 | 0.77 | 0.64 | 0.75 |
+| Max drawdown | -0.18 | -0.19 | -0.20 | -0.22 | -0.27 | -0.34 |
+| Total return | 2.00 | 1.93 | 1.85 | 1.72 | 1.35 | 2.72 |
 | Trades | 49.00 | 49.00 | 49.00 | 49.00 | 49.00 | 1.00 |
 
 | | 0 bp | 5 bp | 10 bp | 20 bp | 50 bp | Buy and hold |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sharpe | 0.61 | 0.58 | 0.54 | 0.48 | 0.30 | 0.68 |
-| Max drawdown | -0.24 | -0.25 | -0.26 | -0.28 | -0.35 | -0.39 |
-| Total return | 0.82 | 0.76 | 0.70 | 0.59 | 0.30 | 1.75 |
+| Sharpe | 0.45 | 0.42 | 0.39 | 0.33 | 0.14 | 0.68 |
+| Max drawdown | -0.22 | -0.23 | -0.24 | -0.27 | -0.34 | -0.39 |
+| Total return | 0.89 | 0.83 | 0.77 | 0.65 | 0.35 | 1.75 |
 | Trades | 67.00 | 67.00 | 67.00 | 67.00 | 67.00 | 1.00 |
 
 Both SPY and RSP would have minimal bp costs because they have massive volumes. Ignoring that, since SPY is a diversified and stable asset, it requires few trades, and its sharpe ratio advantage survived until about 30 bp loss per trade. RSP didn't even have an advantege at 0 bp. 
